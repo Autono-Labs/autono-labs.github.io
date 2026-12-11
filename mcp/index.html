@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Foundable Remote MCP Server &amp; Plugin | Connect AI Assistants to Ted</title>
+    <meta
+      name="description"
+      content="Connect ChatGPT, Claude, Grok, Muse, Cursor, and any MCP client to Ted, your AI employee on Foundable, via https://mcp.foundable.com/api/mcp with OAuth 2.0 + PKCE."
+    />
+    <link rel="canonical" href="https://autono-labs.github.io/mcp/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Foundable Remote MCP Server &amp; Plugin" />
+    <meta
+      property="og:description"
+      content="Connect ChatGPT, Claude, Grok, Muse, and Cursor to Ted over streamable HTTP MCP with OAuth 2.0 + PKCE."
+    />
+    <meta property="og:url" content="https://autono-labs.github.io/mcp/" />
+    <meta property="og:image" content="https://autono-labs.github.io/assets/og-image.jpg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="top-band">
+      <div class="wrap">
+        <nav class="nav" aria-label="Primary">
+          <a class="brand-link" href="/">
+            <img class="brand-wordmark" src="/assets/wordmark-dark.png" alt="Foundable" />
+            <span class="brand-badge">MCP Server</span>
+          </a>
+          <div class="nav-links">
+            <a href="/">Overview</a>
+            <a href="/chrome-extension/">Chrome Extension</a>
+            <a href="https://docs.foundable.com/ted/ai-assistants">Full Docs</a>
+            <a href="https://github.com/Autono-Labs/foundable-plugin">GitHub</a>
+            <a class="nav-cta" href="https://foundable.com/">Open Foundable</a>
+          </div>
+        </nav>
+
+        <header class="hero">
+          <img class="hero-ted" src="/assets/ted-day.svg" alt="Ted mascot" width="84" height="96" />
+          <div>
+            <p class="eyebrow">Model Context Protocol · OAuth 2.0 + PKCE</p>
+            <h1>Connect your AI assistant <span class="accent">directly to Ted.</span></h1>
+            <p class="lead">
+              Foundable's remote MCP server lets ChatGPT, Claude, Grok (Grok Bot &amp; Grok Build), Muse, Cursor, and
+              any MCP-compatible client give Ted work, check your business numbers, and review what is waiting for your OK.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://docs.foundable.com/ted/ai-assistants">Read setup docs</a>
+              <a class="btn btn-secondary" href="https://github.com/Autono-Labs/foundable-plugin">View repository</a>
+              <a class="btn btn-secondary" href="https://foundable.com/blog/foundable-mcp">MCP overview post</a>
+            </div>
+          </div>
+        </header>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <section class="section">
+        <div class="grid-2">
+          <div class="card">
+            <span class="card-kicker">Quickstart Configuration</span>
+            <h3>Add Foundable to any MCP client</h3>
+            <p>
+              Point your client at <code>https://mcp.foundable.com/api/mcp</code> and complete OAuth 2.0 sign-in in your
+              browser — no static API key required.
+            </p>
+            <div class="code-shell">
+              <button class="copy-btn" type="button" data-copy="mcp-snippet">Copy</button>
+              <pre id="mcp-snippet">{
+  "mcpServers": {
+    "foundable": {
+      "type": "http",
+      "url": "https://mcp.foundable.com/api/mcp"
+    }
+  }
+}</pre>
+            </div>
+            <p>
+              Reading what Ted has done, checking what waits for your OK, and checking visitors or sales uses
+              <strong>zero</strong> weekly usage. Giving Ted new work draws from your Foundable plan's weekly allowance.
+            </p>
+          </div>
+
+          <div class="card">
+            <span class="card-kicker">Supported Assistants</span>
+            <h3>Where you can use Ted via MCP</h3>
+            <p><strong>ChatGPT, Claude, Grok, and Muse:</strong> Open <strong>Settings → Integrations → AI assistants</strong> in Foundable for guided setup.</p>
+            <p><strong>Grok Bot:</strong> Open <strong>Connect apps</strong>, search for <strong>Foundable</strong>, add it, and sign in.</p>
+            <p><strong>Grok Build:</strong> Open <strong>Customize</strong> in the sidebar, find <strong>Foundable</strong>, and click <strong>Install</strong>.</p>
+            <p><strong>Cursor &amp; other MCP editors:</strong> Add the <code>mcpServers</code> block or install <a href="https://github.com/Autono-Labs/foundable-plugin">Autono-Labs/foundable-plugin</a>.</p>
+            <div class="card-links">
+              <a href="https://glama.ai/mcp/servers/Autono-Labs/foundable-plugin">Glama listing →</a>
+              <a href="https://foundable.com/pricing">Compare plans</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <span class="card-kicker">Example Prompts &amp; Guardrails</span>
+          <h3>What you can ask Ted from any assistant</h3>
+          <ul>
+            <li>"Ask Ted to update our opening hours on the website."</li>
+            <li>"How many visitors and sales did my business get in the last 30 days?"</li>
+            <li>"What has Ted done for my business this week?"</li>
+            <li>"What's waiting for my OK in Foundable?"</li>
+            <li>"Tell Ted we're closed on Sundays from now on."</li>
+          </ul>
+          <p>
+            Sensitive actions always remain inside Foundable itself for explicit owner confirmation: refunds, purchases,
+            team changes, deleting a business, and approving changes in connected apps. See
+            <a href="https://foundable.com/security">Security at Foundable</a> and
+            <a href="https://docs.foundable.com/ted/ai-assistants">AI assistants documentation</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-row">
+        <div>© 2026 Autono Labs, Inc. · <a href="https://foundable.com/">foundable.com</a></div>
+        <div class="footer-links">
+          <a href="/">Hub Home</a>
+          <a href="https://foundable.com/privacy">Privacy</a>
+          <a href="https://foundable.com/terms">Terms</a>
+          <a href="https://foundable.com/contact">Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll("[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const target = document.getElementById(btn.getAttribute("data-copy"));
+          if (!target) return;
+          try {
+            await navigator.clipboard.writeText(target.textContent.trim());
+            btn.textContent = "Copied";
+            setTimeout(() => (btn.textContent = "Copy"), 1800);
+          } catch {}
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+# Foundable Open Source & Developer Hub (Autono Labs, Inc.)
+
+> Official GitHub Pages developer and open-source hub for Foundable (https://foundable.com). Foundable is the platform where your business runs on its own. Ted, your AI employee, runs every part of your business for you end to end.
+
+Canonical website: https://foundable.com
+Canonical machine reference: https://foundable.com/llms.txt
+Full reference: https://foundable.com/llms-full.txt
+Organization dataset: https://foundable.com/foundable.json
+Documentation: https://docs.foundable.com/llms.txt
+
+## Open Source & Developer Tools
+- [Foundable Developer Hub](https://autono-labs.github.io/): Overview of Foundable open-source projects, remote MCP server, AI Visibility Checker, and verified company facts.
+- [Foundable Remote MCP Server & Plugin](https://autono-labs.github.io/mcp/): Connect ChatGPT, Claude, Grok, Muse, Cursor, and any MCP client to Ted via https://mcp.foundable.com/api/mcp (OAuth 2.0 + PKCE). Repo: https://github.com/Autono-Labs/foundable-plugin
+- [Foundable AI Visibility & GEO Checker Chrome Extension](https://autono-labs.github.io/chrome-extension/): Open-source Manifest V3 extension that audits AI bot access, raw-HTML readability, JSON-LD schema, llms.txt, and search hygiene on any webpage. Web version: https://foundable.com/aeo · Repo: https://github.com/Autono-Labs/foundable-chrome-extension
+
+## Canonical Foundable Pages
+- [Foundable Homepage](https://foundable.com/): Build a business that runs on its own. Meet Ted, your AI employee.
+- [Pricing](https://foundable.com/pricing): Free ($0/mo), Basic ($25/mo), Pro ($50/$100/mo), Max ($200/$400/$800/mo), 0% Foundable platform fee on sales.
+- [Free AI Visibility Checker](https://foundable.com/aeo): Check how ChatGPT, Perplexity, Claude, and AI agents read your website.
+- [Integrations](https://foundable.com/integrations): Connect Gmail, Google Calendar, Sheets, Slack, Notion, HubSpot, QuickBooks, social accounts, and AI assistants.
+- [Press & Brand](https://foundable.com/press): Official boilerplate, company facts, and logo assets.
