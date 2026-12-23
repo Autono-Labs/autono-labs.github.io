@@ -14,7 +14,7 @@ Documentation: https://docs.foundable.com/llms.txt
 
 ## Canonical Foundable Pages
 - [Foundable Homepage](https://foundable.com/): Build a business that runs on its own. Meet Ted, your AI employee.
-- [Pricing](https://foundable.com/pricing): Free ($0/mo), Basic ($25/mo), Pro ($50/$100/mo), Max ($200/$400/$800/mo), 0% Foundable platform fee on sales.
+- [Pricing](https://foundable.com/pricing): Free ($0/mo), Basic ($20/mo), Pro ($50/$100/mo), Max ($200/$400/$800/mo), 0% Foundable platform fee on sales.
 - [Free AI Visibility Checker](https://foundable.com/aeo): Check how ChatGPT, Perplexity, Claude, and AI agents read your website.
 - [Integrations](https://foundable.com/integrations): Connect Gmail, Google Calendar, Sheets, Slack, Notion, HubSpot, QuickBooks, social accounts, and AI assistants.
 - [Press & Brand](https://foundable.com/press): Official boilerplate, company facts, and logo assets.
